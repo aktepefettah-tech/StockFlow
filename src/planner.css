@@ -1,0 +1,26 @@
+.itemStrip,.planTitle,.curveKeys,.curveKeys span,.expense,.inputs label div{display:flex;align-items:center}
+.itemStrip{gap:5%;color:var(--muted);font-size:13px;flex-wrap:wrap;row-gap:14px}
+.itemStrip label{min-width:0;width:27%}.itemStrip b,.expense b{display:block;color:var(--text);font-size:16px;margin-top:5px}
+.itemStrip select,.itemStrip button{color:var(--text);font-weight:600;font-size:14px}.itemStrip button{margin-left:auto}
+.model{display:grid;grid-template-columns:minmax(265px,28%) minmax(0,1fr);gap:18px;align-items:start}
+.inputs .head span,.planTitle b{color:var(--purple);font-size:12px;background:var(--soft);border-radius:6px;padding:4px 8px}
+.inputs form{gap:15px;margin-top:22px}.inputs label{font-size:13px;font-weight:500}
+.inputs label div{border:1px solid var(--line);border-radius:9px;padding-right:14px;color:var(--muted);white-space:nowrap}
+.inputs label div:focus-within{outline:2px solid var(--purple)}
+.inputs input{border:0;outline:none;width:100%;color:var(--text);font-size:15px;font-weight:600}
+.inputs form .link{padding:0 0 14px}.inputs button:disabled{opacity:.6;cursor:default}
+.results,.planCards{min-width:0;display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.planCards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.planTitle{justify-content:space-between;gap:8px;color:var(--muted);font-weight:600}
+.planCards section:first-child{background:#5338cd;border-color:transparent}
+.planCards section:first-child :is(strong,p,.planTitle){color:white}.planCards section:first-child b{background:#ffffff24;color:white}
+.planCards strong{margin:8px 0 2px}.decision{background:#dff6ef;color:#086450;padding:13px 18px;border-radius:10px;line-height:1.5}.decision.due{background:#fff0d6;color:#93430a}
+.dark .decision{background:#133832;color:#a6f6de}.dark .decision.due{background:#442f18;color:#ffd893}
+.curveKeys,.curveKeys span{gap:12px;flex-wrap:wrap;color:var(--muted);font-size:12px}.curveKeys span{gap:5px}.curveKeys i{width:14px;height:3px}
+.costGraph svg{width:100%;min-width:560px;display:block;fill:var(--muted);font-size:12px}
+.expense{background:var(--bg);border-radius:10px;justify-content:space-between;color:var(--muted);padding:14px 20px;gap:14px;flex-wrap:wrap;margin:14px 0 9px;font-size:13px}
+.expense b{font-size:15px}.expense div:last-child b{color:var(--purple)}
+.math{padding:16px 20px}.math summary{cursor:pointer;color:var(--purple);font-weight:600}.math p{margin-top:12px}
+@media(max-width:1150px){.itemStrip{gap:18px}.model{gap:12px}.planTitle{flex-wrap:wrap}.planCards section{padding:16px}}
+@media(max-width:800px){.model{grid-template-columns:minmax(0,1fr)}.itemStrip label{width:100%}.itemStrip button{margin-left:0}.inputs form{grid-template-columns:1fr 1fr}.inputs label{min-width:0;align-content:end}.inputs button{grid-column:1/-1}.planCards section{padding:13px}.planTitle{font-size:13px}.planCards{gap:9px}.expense{padding:12px}.costGraph svg{min-width:500px}}
+@media(max-width:450px){.inputs form{grid-template-columns:minmax(0,1fr)}.itemStrip{justify-content:space-between}.itemStrip b{font-size:14px}.itemStrip button{width:100%}}
