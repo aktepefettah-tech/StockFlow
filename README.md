@@ -1,5 +1,8 @@
 # StockFlow | Stok yönetimi ve sipariş planlama
 
+- **Canlı Demo (Netlify):** https://imaginative-frangipane-f04daf.netlify.app/
+- **GitHub Deposu:** https://github.com/aktepefettah-tech/StockFlow
+
 StockFlow, küçük bir deponun stok takibini ve satın alma kararlarını örnek verilerle gösteren bir web uygulamasıdır. Hangi ürünlerin yıllık tüketim değerinde en büyük payı tuttuğunu, ne zaman ve kaç adet sipariş verilmesinin uygun olabileceğini hesaplar.
 
 ![Genel bakış ve stok tablosu](dashboard.png)
